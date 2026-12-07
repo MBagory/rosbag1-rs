@@ -5,6 +5,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-08
+
 ### Added
 
 - `MessageDefinition::parse`: ROS 1 message definitions, with their `MSG:` sections, constants and fixed and variable arrays.
@@ -13,4 +15,5 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Test bags written by ROS Noetic, with the values ROS reads from them; fuzz targets.
 - The Apache-2.0 license, contribution rules, CI.
 
-[Unreleased]: https://github.com/MBagory/rosbag1-rs/commits/main
+[Unreleased]: https://github.com/MBagory/rosbag1-rs/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/MBagory/rosbag1-rs/releases/tag/v0.1.0

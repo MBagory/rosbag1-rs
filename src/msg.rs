@@ -426,7 +426,7 @@ mod tests {
         let FieldType::Message(empty) = root.fields[4].ty else {
             panic!()
         };
-        assert!(def.get(empty).fields.is_empty());
+        assert_eq!(def.get(empty).fields, []);
         // header 4 + 8 + 4, pair 2 × 8, many 4, blob 4, nothing 0.
         assert_eq!(
             def.min_size_of(FieldType::Message(def.root_id())),

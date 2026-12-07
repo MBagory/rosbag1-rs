@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "rosbag1-rs"
+abstract: "Reads ROS 1 bags and decodes ROS 1 messages in Rust, with serde."
+type: software
+authors:
+  - family-names: "Bagory"
+    given-names: "Matthieu"
+license: Apache-2.0
+repository-code: "https://github.com/MBagory/rosbag1-rs"
+keywords:
+  - ROS
+  - rosbag
+  - robotics
+  - Rust

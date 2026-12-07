@@ -1,0 +1,568 @@
+[
+ {
+  "topic": "/imu",
+  "type": "sensor_msgs/Imu",
+  "callerid": null,
+  "latching": false,
+  "time_ns": 1700000100000000000,
+  "value": {
+   "header": {
+    "seq": 7,
+    "stamp": 1700000000123456789,
+    "frame_id": "imu_link"
+   },
+   "orientation": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.7071067811865476,
+    "w": 0.7071067811865476
+   },
+   "orientation_covariance": [
+    0.0,
+    0.01,
+    0.02,
+    0.03,
+    0.04,
+    0.05,
+    0.06,
+    0.07,
+    0.08
+   ],
+   "angular_velocity": {
+    "x": 0.1,
+    "y": -0.2,
+    "z": 0.3
+   },
+   "angular_velocity_covariance": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "linear_acceleration": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 9.80665
+   },
+   "linear_acceleration_covariance": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ {
+  "topic": "/joints",
+  "type": "sensor_msgs/JointState",
+  "callerid": null,
+  "latching": false,
+  "time_ns": 1700000100000000001,
+  "value": {
+   "header": {
+    "seq": 1,
+    "stamp": 1700000000000000005,
+    "frame_id": ""
+   },
+   "name": [
+    "shoulder",
+    "elbow"
+   ],
+   "position": [
+    0.5,
+    -1.25
+   ],
+   "velocity": [
+    0.0,
+    0.1
+   ],
+   "effort": []
+  }
+ },
+ {
+  "topic": "/joints",
+  "type": "sensor_msgs/JointState",
+  "callerid": null,
+  "latching": false,
+  "time_ns": 1700000100000000002,
+  "value": {
+   "header": {
+    "seq": 2,
+    "stamp": 1700000001000000005,
+    "frame_id": ""
+   },
+   "name": [],
+   "position": [],
+   "velocity": [],
+   "effort": []
+  }
+ },
+ {
+  "topic": "/tf",
+  "type": "tf2_msgs/TFMessage",
+  "callerid": null,
+  "latching": false,
+  "time_ns": 1700000100000000003,
+  "value": {
+   "transforms": [
+    {
+     "header": {
+      "seq": 1,
+      "stamp": 1700000002000000001,
+      "frame_id": "world"
+     },
+     "child_frame_id": "link1",
+     "transform": {
+      "translation": {
+       "x": 1.0,
+       "y": 2.0,
+       "z": -1.0
+      },
+      "rotation": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "w": 1.0
+      }
+     }
+    },
+    {
+     "header": {
+      "seq": 2,
+      "stamp": 1700000002000000002,
+      "frame_id": "world"
+     },
+     "child_frame_id": "link2",
+     "transform": {
+      "translation": {
+       "x": 2.0,
+       "y": 4.0,
+       "z": -2.0
+      },
+      "rotation": {
+       "x": 0.0,
+       "y": 0.0,
+       "z": 0.0,
+       "w": 1.0
+      }
+     }
+    }
+   ]
+  }
+ },
+ {
+  "topic": "/diagnostics",
+  "type": "diagnostic_msgs/DiagnosticArray",
+  "callerid": null,
+  "latching": false,
+  "time_ns": 1700000100000000004,
+  "value": {
+   "header": {
+    "seq": 3,
+    "stamp": 1700000003000000000,
+    "frame_id": ""
+   },
+   "status": [
+    {
+     "level": 1,
+     "name": "battery",
+     "message": "low",
+     "hardware_id": "bms",
+     "values": [
+      {
+       "key": "voltage",
+       "value": "21.3"
+      },
+      {
+       "key": "cells",
+       "value": "6"
+      }
+     ]
+    },
+    {
+     "level": 0,
+     "name": "motors",
+     "message": "",
+     "hardware_id": "",
+     "values": []
+    }
+   ]
+  }
+ },
+ {
+  "topic": "/fix",
+  "type": "sensor_msgs/NavSatFix",
+  "callerid": null,
+  "latching": false,
+  "time_ns": 1700000100000000005,
+  "value": {
+   "header": {
+    "seq": 4,
+    "stamp": 1700000004999999999,
+    "frame_id": "gps"
+   },
+   "status": {
+    "status": 0,
+    "service": 1
+   },
+   "latitude": 48.8566,
+   "longitude": 2.3522,
+   "altitude": 35.0,
+   "position_covariance": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    4.0
+   ],
+   "position_covariance_type": 2
+  }
+ },
+ {
+  "topic": "/marker",
+  "type": "visualization_msgs/Marker",
+  "callerid": null,
+  "latching": false,
+  "time_ns": 1700000100000000006,
+  "value": {
+   "header": {
+    "seq": 5,
+    "stamp": 1700000005000000000,
+    "frame_id": "map"
+   },
+   "ns": "path",
+   "id": -4,
+   "type": 4,
+   "action": 0,
+   "pose": {
+    "position": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    "orientation": {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0,
+     "w": 0.0
+    }
+   },
+   "scale": {
+    "x": 0.1,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "color": {
+    "r": 1.0,
+    "g": 0.5,
+    "b": 0.25,
+    "a": 1.0
+   },
+   "lifetime": 2500000000,
+   "frame_locked": true,
+   "points": [
+    {
+     "x": 0.0,
+     "y": 0.0,
+     "z": 0.0
+    },
+    {
+     "x": 1.0,
+     "y": 2.0,
+     "z": 3.0
+    }
+   ],
+   "colors": [
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    },
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 0.5
+    }
+   ],
+   "text": "",
+   "mesh_resource": "",
+   "mesh_use_embedded_materials": false
+  }
+ },
+ {
+  "topic": "/rosout",
+  "type": "rosgraph_msgs/Log",
+  "callerid": null,
+  "latching": false,
+  "time_ns": 1700000100000000007,
+  "value": {
+   "header": {
+    "seq": 4,
+    "stamp": 1700000006000000004,
+    "frame_id": ""
+   },
+   "level": 4,
+   "name": "/node",
+   "msg": "battery low",
+   "file": "node.py",
+   "function": "run",
+   "line": 42,
+   "topics": [
+    "/rosout",
+    "/cmd"
+   ]
+  }
+ },
+ {
+  "topic": "/rosout",
+  "type": "rosgraph_msgs/Log",
+  "callerid": null,
+  "latching": false,
+  "time_ns": 1700000100000000008,
+  "value": {
+   "header": {
+    "seq": 8,
+    "stamp": 1700000006000000008,
+    "frame_id": ""
+   },
+   "level": 8,
+   "name": "/node",
+   "msg": "lost link",
+   "file": "node.py",
+   "function": "run",
+   "line": 42,
+   "topics": [
+    "/rosout",
+    "/cmd"
+   ]
+  }
+ },
+ {
+  "topic": "/rosout",
+  "type": "rosgraph_msgs/Log",
+  "callerid": null,
+  "latching": false,
+  "time_ns": 1700000100000000009,
+  "value": {
+   "header": {
+    "seq": 16,
+    "stamp": 1700000006000000016,
+    "frame_id": ""
+   },
+   "level": 16,
+   "name": "/node",
+   "msg": "abort",
+   "file": "node.py",
+   "function": "run",
+   "line": 42,
+   "topics": [
+    "/rosout",
+    "/cmd"
+   ]
+  }
+ },
+ {
+  "topic": "/image",
+  "type": "sensor_msgs/Image",
+  "callerid": null,
+  "latching": false,
+  "time_ns": 1700000100000000010,
+  "value": {
+   "header": {
+    "seq": 6,
+    "stamp": 1700000007000000000,
+    "frame_id": "cam"
+   },
+   "height": 2,
+   "width": 2,
+   "encoding": "rgb8",
+   "is_bigendian": 0,
+   "step": 6,
+   "data": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  }
+ },
+ {
+  "topic": "/text",
+  "type": "std_msgs/String",
+  "callerid": null,
+  "latching": false,
+  "time_ns": 1700000100000000011,
+  "value": {
+   "data": "héllo ✓"
+  }
+ },
+ {
+  "topic": "/text",
+  "type": "std_msgs/String",
+  "callerid": null,
+  "latching": false,
+  "time_ns": 1700000100000000012,
+  "value": {
+   "data": ""
+  }
+ },
+ {
+  "topic": "/empty",
+  "type": "std_msgs/Empty",
+  "callerid": null,
+  "latching": false,
+  "time_ns": 1700000100000000013,
+  "value": {}
+ },
+ {
+  "topic": "/mixed",
+  "type": "std_msgs/String",
+  "callerid": null,
+  "latching": false,
+  "time_ns": 1700000100000000014,
+  "value": {
+   "data": "first"
+  }
+ },
+ {
+  "topic": "/custom",
+  "type": "rosbag1_test/Custom",
+  "callerid": null,
+  "latching": false,
+  "time_ns": 1700000100000000015,
+  "value": {
+   "header": {
+    "seq": 4294967295,
+    "stamp": 4294967295999999999,
+    "frame_id": "c"
+   },
+   "flag": true,
+   "b": -128,
+   "c": 255,
+   "i16": -32768,
+   "u16": 65535,
+   "i32": -2147483648,
+   "u32": 4294967295,
+   "i64": -9223372036854775808,
+   "u64": 18446744073709551615,
+   "f32": 0.10000000149011612,
+   "f64": -1e-300,
+   "s": "ascii",
+   "t": 1000000002,
+   "d": -500000000,
+   "inner": {
+    "x": 1.5,
+    "label": "in",
+    "values": [
+     1,
+     -2,
+     3
+    ]
+   },
+   "inners": [
+    {
+     "x": 0.0,
+     "label": "",
+     "values": []
+    },
+    {
+     "x": -2.5,
+     "label": "z",
+     "values": [
+      9
+     ]
+    }
+   ],
+   "pair": [
+    {
+     "x": 1.0,
+     "label": "a",
+     "values": [
+      1
+     ]
+    },
+    {
+     "x": 2.0,
+     "label": "b",
+     "values": []
+    }
+   ],
+   "blob": [
+    0,
+    1,
+    254,
+    255
+   ],
+   "quad": [
+    9,
+    8,
+    7,
+    6
+   ],
+   "names": [
+    "n1",
+    "n2",
+    "n3"
+   ],
+   "two_names": [
+    "left",
+    "right"
+   ],
+   "times": [
+    0,
+    10000000020
+   ],
+   "durations": [
+    1,
+    -3000000000
+   ],
+   "flags": [
+    true,
+    false,
+    true
+   ],
+   "points": [
+    {
+     "x": 1.0,
+     "y": 2.0,
+     "z": 3.0
+    }
+   ],
+   "nothing": {}
+  }
+ },
+ {
+  "topic": "/latched",
+  "type": "std_msgs/String",
+  "callerid": "/talker",
+  "latching": true,
+  "time_ns": 1700000200000000000,
+  "value": {
+   "data": "latched"
+  }
+ }
+]

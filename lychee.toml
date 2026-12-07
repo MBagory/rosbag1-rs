@@ -1,0 +1,11 @@
+# Link checker configuration (https://lychee.cli.rs)
+max_retries = 3
+timeout = 20
+accept = ["200..=299", "403", "429"]
+exclude = [
+  # Not reachable until the first push and release.
+  "^https://github.com/MBagory/rosbag1-rs",
+  "^https://docs.rs/rosbag1",
+  "^https://api.scorecard.dev",
+  "^https://scorecard.dev/viewer",
+]

@@ -1,0 +1,48 @@
+[package]
+name = "rosbag1"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Reads ROS 1 bags and decodes ROS 1 messages from their definitions, with serde"
+license = "Apache-2.0"
+repository = "https://github.com/MBagory/rosbag1-rs"
+documentation = "https://docs.rs/rosbag1"
+readme = "README.md"
+keywords = ["ros", "rosbag", "robotics", "serde", "decoder"]
+categories = ["parser-implementations", "encoding", "science::robotics"]
+include = ["src/**", "README.md", "CHANGELOG.md", "LICENSE"]
+
+[dependencies]
+# Chunk decompression in Rust, with no C: bzip2's default backend is libbz2-rs-sys.
+bzip2 = "0.6.1"
+lz4_flex = { version = "0.14.2", default-features = false, features = ["std", "frame", "safe-decode"] }
+serde = { version = "1.0.229", features = ["derive"] }
+
+[dev-dependencies]
+# float_roundtrip: expected values compare exactly.
+serde_json = { version = "1.0.157", features = ["float_roundtrip"] }
+
+# The tests read thousands of cut and corrupted bags: debug builds of serde code are 15 times slower.
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[package.metadata.docs.rs]
+all-features = true
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+missing_debug_implementations = "warn"
+unreachable_pub = "warn"
+rust_2018_idioms = { level = "warn", priority = -1 }
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+dbg_macro = "warn"
+todo = "warn"
+unwrap_used = "warn"
+# Wire formats: lengths are u32 and offsets u64, converted where the format defines them.
+cast_possible_truncation = "allow"

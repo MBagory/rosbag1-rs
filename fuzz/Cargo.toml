@@ -1,0 +1,30 @@
+[package]
+name = "rosbag1-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2024"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4.13"
+rosbag1 = { path = ".." }
+serde = "1.0.229"
+
+[[bin]]
+name = "bag"
+path = "fuzz_targets/bag.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "decode"
+path = "fuzz_targets/decode.rs"
+test = false
+doc = false
+bench = false
+
+# Its own workspace: not part of the crate's builds.
+[workspace]

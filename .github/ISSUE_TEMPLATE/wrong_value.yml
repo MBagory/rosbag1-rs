@@ -1,0 +1,27 @@
+name: Bag or message not read correctly
+description: A bag fails to read, or a message decodes to other values than ROS gives
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: The error, or the expected and actual values (and how ROS reads them, for example with `rosbag` in Python).
+    validations:
+      required: true
+  - type: textarea
+    id: definition
+    attributes:
+      label: Message type and definition
+      description: The `message_definition` of the connection (`rosbag info` lists the types; `rosmsg show` prints a definition).
+  - type: input
+    id: bag
+    attributes:
+      label: Bag
+      description: ROS distribution, how it was recorded, its compression; attach a small bag if you can share one.
+  - type: input
+    id: version
+    attributes:
+      label: Crate version or commit
+    validations:
+      required: true
